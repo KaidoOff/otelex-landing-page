@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 
-$to = getenv('MAIL_TO') ?: 'reloadanta@yandex.ru';
+$to = getenv('MAIL_TO') ?: '';
 
 function cleanText($value): string
 {
