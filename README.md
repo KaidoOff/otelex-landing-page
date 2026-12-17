@@ -2,7 +2,7 @@
 
 ![Project Preview](./screenshots/preview.png)
 
-🔗 **Live Demo:** [otelex.vercel.app](https://vercel.app)
+🔗 **Live Demo:** [otelex.vercel.app](https://otelex.vercel.app)
 
 ## Overview
 A responsive, production-ready landing page built for Otelex, a service providing online booking systems and marketing solutions for hotels, guest houses, and resorts. Developed from scratch using pure HTML5, CSS3, and vanilla JavaScript without external libraries or frameworks to ensure maximum loading speed and clean code structure.
